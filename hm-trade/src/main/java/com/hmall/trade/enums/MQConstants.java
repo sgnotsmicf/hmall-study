@@ -1,0 +1,16 @@
+package com.hmall.trade.enums;
+
+/**
+ * @Author: lixiang
+ * @CreateDate: 2025/8/15 15:20
+ * @Version: 1.0
+ * @Description:
+ */
+
+
+public interface MQConstants {
+    String DELAY_EXCHANGE_NAME = "trade.delay.direct";
+    String DELAY_ORDER_QUEUE_NAME = "trade.delay.order.queue";
+    String DELAY_ORDER_KEY = "delay.order.query";
+}
+

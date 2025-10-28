@@ -1,0 +1,5 @@
+hm:
+  db:
+    host: mysql
+    pw: 123
+    database: hm-cart
